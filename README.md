@@ -1,0 +1,46 @@
+<div align="center">
+
+<img src="./assets/gemini-neko-banner.jpg" alt="Gemini Neko Banner" width="760" />
+
+<h1>✦ Hi, I'm litgalire123-blip 🐾</h1>
+
+<p>
+  <strong>AI 工具探索者 · Antigravity 插件爱好者 · 开源新手村出发中 🚀</strong>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/AI_Tools-Exploring-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="AI Tools" />
+  <img src="https://img.shields.io/badge/Antigravity-Plugins-9B72CB?style=for-the-badge&logo=sparkles&logoColor=white" alt="Antigravity Plugins" />
+  <img src="https://img.shields.io/badge/Open_Source-Newbie_Adventure-D96570?style=for-the-badge&logo=github&logoColor=white" alt="Open Source" />
+</p>
+
+<img src="./assets/gemini-divider.svg" alt="Gemini Sparkle Divider" width="100%" />
+
+</div>
+
+### 🐱 关于我 / About Me
+
+- 🌌 正在用 **AI 协作** 探索开源世界的萌新，一步步把脑洞变成真正能跑的小作品
+- 🔌 目前最感兴趣的方向：**AI 效率工具**、**Antigravity（反重力）插件**、以及各种好玩的小应用
+- ☁️ 喜欢动手折腾新东西，从云服务器部署一路摸索到 Git & GitHub 开源协作
+- ✨ 相信「好点子 + 持续迭代」比「一开始就完美」更重要
+
+---
+
+### 🗺️ 正在探索 / Currently Exploring
+
+| 方向 | 状态 | 简介 |
+| :--- | :--- | :--- |
+| 🔌 **Antigravity 插件** | `🌱 起步中` | 从个性化主题、实用 Skill 工作流做起，逐步挑战 Hooks 与侧边栏小工具 |
+| 📦 **开源基础功** | `⚡ 学习中` | 熟悉 Git 工作流、规范 README、开源协议与版本发布 |
+| 💡 **AI 创意实验** | `💭 构思中` | 探索 AI 输入法与更多日常提效小工具的有趣玩法 |
+
+---
+
+<div align="center">
+
+<img src="./assets/gemini-divider.svg" alt="Gemini Sparkle Divider" width="100%" />
+
+<sub>✦ Powered by Curiosity, AI Collaboration & Gemini Neko 🐾</sub>
+
+</div>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 32" width="900" height="32" role="img" aria-label="Gemini sparkle divider">
+  <defs>
+    <linearGradient id="gemini-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4285F4" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#4285F4" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#9B72CB" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#D96570" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#D96570" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gemini-star" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4285F4"/>
+      <stop offset="55%" stop-color="#9B72CB"/>
+      <stop offset="100%" stop-color="#D96570"/>
+    </linearGradient>
+  </defs>
+  <rect x="40" y="15" width="380" height="2" rx="1" fill="url(#gemini-line)"/>
+  <rect x="480" y="15" width="380" height="2" rx="1" fill="url(#gemini-line)"/>
+  <path d="M450 4 C451.8 12.2 453.8 14.2 462 16 C453.8 17.8 451.8 19.8 450 28 C448.2 19.8 446.2 17.8 438 16 C446.2 14.2 448.2 12.2 450 4 Z" fill="url(#gemini-star)"/>
+  <path d="M422 10 C422.8 13.8 423.7 14.7 427.5 15.5 C423.7 16.3 422.8 17.2 422 21 C421.2 17.2 420.3 16.3 416.5 15.5 C420.3 14.7 421.2 13.8 422 10 Z" fill="#4285F4" opacity="0.8"/>
+  <path d="M478 10 C478.8 13.8 479.7 14.7 483.5 15.5 C479.7 16.3 478.8 17.2 478 21 C477.2 17.2 476.3 16.3 472.5 15.5 C476.3 14.7 477.2 13.8 478 10 Z" fill="#D96570" opacity="0.8"/>
+</svg>
