@@ -2,7 +2,7 @@
 
 <img src="./assets/gemini-neko-banner.jpg" alt="Gemini Neko Banner" width="760" />
 
-<h1>✦ Hi, I'm litgalire123-blip 🐾</h1>
+<h1>✦ Hi, I'm Limix 🐾</h1>
 
 <p>
   <strong>AI 工具探索者 · Antigravity 插件爱好者 · 开源新手村出发中 🚀</strong>
