@@ -31,7 +31,7 @@
 
 | 项目 | 标签 | 简介 |
 | :--- | :--- | :--- |
-| 🛡️ [**antigravity-plugin-guardian**](https://github.com/litgalire123-blip/antigravity-plugin-guardian) | `Antigravity 插件` · `零依赖` · `MIT` | **插件守护小球**：极简可拖动白色悬浮球，零轮询自动发现新安装插件，静默巡检运行状态、防冲突配置与 GitHub 新版本（32MB 内存上限 / 空闲 0% CPU） |
+| 🛡️ [**antigravity-plugin-guardian**](https://github.com/litgalire123-blip/antigravity-plugin-guardian) | `Antigravity 插件` · `零依赖` · `跨平台 CI` · `MIT` | **插件守护小球**：极简可拖动白色悬浮球，零轮询自动发现新插件，静默巡检运行状态、智能防冲突与 GitHub 新版本（32MB 内存上限 / 空闲 0% CPU） |
 
 ---
 
