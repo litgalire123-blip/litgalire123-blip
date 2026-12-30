@@ -27,11 +27,19 @@
 
 ---
 
+### ✨ 开源作品 / Featured Projects
+
+| 项目 | 标签 | 简介 |
+| :--- | :--- | :--- |
+| 🛡️ [**antigravity-plugin-guardian**](https://github.com/litgalire123-blip/antigravity-plugin-guardian) | `Antigravity 插件` · `零依赖` · `MIT` | **插件守护小球**：极简可拖动白色悬浮球，零轮询自动发现新安装插件，静默巡检运行状态、防冲突配置与 GitHub 新版本（32MB 内存上限 / 空闲 0% CPU） |
+
+---
+
 ### 🗺️ 正在探索 / Currently Exploring
 
 | 方向 | 状态 | 简介 |
 | :--- | :--- | :--- |
-| 🔌 **Antigravity 插件** | `🌱 起步中` | 从个性化主题、实用 Skill 工作流做起，逐步挑战 Hooks 与侧边栏小工具 |
+| 🔌 **Antigravity 插件** | `🚀 已发布首个作品` | 已开源 `antigravity-plugin-guardian`，继续探索更多实用插件与侧边栏小工具 |
 | 📦 **开源基础功** | `⚡ 学习中` | 熟悉 Git 工作流、规范 README、开源协议与版本发布 |
 | 💡 **AI 创意实验** | `💭 构思中` | 探索 AI 输入法与更多日常提效小工具的有趣玩法 |
 
